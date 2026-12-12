@@ -1,12 +1,14 @@
 # Pixel Morph
 
-Inspired by [obamify.com](https://obamify.com/)
+A browser app that rebuilds one image out of another image's pixels. Every pixel of the source picture flies to a new spot until, together, they form the target picture. No pixel is recolored: the cow below becomes the dog using only the cow's own colors.
 
-A browser-based JavaScript application that rearranges source pixels to reconstruct a target image using the original source color palette.
+<p align="center">
+  <img src="docs/morph.gif" width="384" alt="Pixel Morph animation: the pixels of a cow photo rearrange themselves into a photo of a dog">
+</p>
 
-## Live Demo
+**[Try the Live Demo](https://toodlesmrpoodle.github.io/Pixel-Morph/)**: pick two images (or two presets) and press **Start Morph**.
 
-[Try the Live Demo](https://toodlesmrpoodle.github.io/Pixel-Morph/)
+Plain JavaScript and the HTML5 Canvas API, with no libraries or build step. Inspired by [obamify.com](https://obamify.com/).
 
 ---
 
